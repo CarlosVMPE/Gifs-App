@@ -7,5 +7,7 @@
         "angular-component": {
             "skipChangeDetectionOnPush": true
         }
-    }
+    },
+    "chat.editor.fontSize": 17,
+    "chat.fontSize": 17
 }

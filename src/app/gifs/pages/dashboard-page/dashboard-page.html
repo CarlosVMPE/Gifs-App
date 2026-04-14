@@ -1,10 +1,22 @@
 <div
   class="bg-slate-100 overflow-y-scroll w-screen h-screen antialiased text-slate-300 selection:bg-blue-600 selection:text-white">
   <div class="flex flex-col relative w-screen">
-    <!-- gifs-side-menu -->
-    <gifs-side-menu />
+    <div class="mb-14 md:hidden">
+      <button (click)="toggleMenu()"
+        class="md:hidden fixed top-4 left-4 z-40 inline-flex items-center justify-center rounded-full bg-slate-900 p-3 text-white shadow-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+        <i [class]="menuOpen ? 'fa-solid fa-xmark' : 'fa-solid fa-bars'"></i>
+        <span class="sr-only">Toggle menu</span>
+      </button>
+    </div>
 
-    <div class="ml-72 px-4 flex flex-col flex-1 text-slate-800">
+    @if (menuOpen) {
+      <div class="md:hidden fixed inset-0 z-20 bg-slate-950/60" (click)="toggleMenu()"></div>
+    }
+
+    <!-- gifs-side-menu -->
+    <gifs-side-menu [open]="menuOpen" />
+
+    <div class="md:ml-72 ml-0 px-4 flex flex-col flex-1 text-slate-800">
       <router-outlet />
     </div>
   </div>

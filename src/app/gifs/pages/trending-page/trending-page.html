@@ -1,3 +1,21 @@
-<div class="py-5">
+<!-- <div class="py-5">
   <gif-list [gifs]="gifsService.trendingGifs()" />
+</div>
+ -->
+
+<div class="h-screen overflow-y-scroll grid grid-cols-2 md:grid-cols-4 gap-4 py-5"
+  (scroll)="onScroll($event)"
+  #groupDiv
+>
+
+  @for(group of gifsService.trendingGifGroup(); track $index) {
+  <div class="grid gap-4">
+    @for(gif of group; track $index) {
+    <div>
+      <img class="h-full max-w-full rounded-lg object-contain"
+      [src]="gif.url" [alt]="gif.title" />
+    </div>
+    }
+  </div>
+  }
 </div>

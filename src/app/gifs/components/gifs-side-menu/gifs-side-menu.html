@@ -1,7 +1,10 @@
-<div id="menu" class="w-70 bg-gray-900 min-h-screen z-10 text-slate-300 fixed left-0 h-screen overflow-y-scroll">
+<div id="menu"
+  class="w-70 bg-gray-900 min-h-screen text-slate-300 fixed left-0 top-0 h-screen overflow-y-scroll transform transition-transform duration-200 z-30 md:translate-x-0"
+  [class.-translate-x-full]="!open" [class.pt-14]="open">
   <!-- gifs-side-menu-header -->
   <gifs-side-menu-header />
 
   <!-- gifs-side-menu-options -->
   <gifs-side-menu-options />
 </div>
+

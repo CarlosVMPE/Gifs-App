@@ -4,7 +4,7 @@ export const environment = {
   companySlogan: 'Maneja tus gifs',
 
   // Api keys
-  giphyApikey: 'ylgtWhkcOvWkCmAW74ISaYasDE6kP1u7',
+  giphyApikey: '',
   giphyURL: 'https://api.giphy.com/v1',
   // URLs
 };
